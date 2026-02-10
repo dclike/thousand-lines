@@ -2,7 +2,7 @@
 
 ```sh
 npm i
-npm start dev
+npm run dev
 ```
 
 Check source code
